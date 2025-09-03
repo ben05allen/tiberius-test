@@ -1,0 +1,18 @@
+[package]
+name = "az-db"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+dotenv = "0.15.0"
+serde = { version = "1.0.219", features = ["derive"] }
+tiberius = { version = "0.12.3", default-features = false, features = [
+  "tds73",
+  "rustls",
+  "bigdecimal",
+  "time",
+] }
+tokio = { version = "1.47.1", features = ["full"] }
+tokio-util = { version = "0.7.16", features = ["compat"] }
+uuid = { version = "1.18.1", features = ["v4"] }
